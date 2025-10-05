@@ -22,7 +22,7 @@ export default function Header({ activeTab, onTabChange }: HeaderProps) {
     return (
         <div className="hidden md:flex container mx-auto flex-col gap-2 pt-12 pb-4">
             <div>
-                <Image src="/images/brand-icon.png" alt="Inblox Logo" width={116} height={40} />
+                <Image src="/images/brand-icon.png" alt="Inblox Logo" className="mb-1" width={116} height={40} />
             </div>
 
             <div className="flex items-center justify-between">

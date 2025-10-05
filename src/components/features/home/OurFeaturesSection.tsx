@@ -57,17 +57,17 @@ export function OurFeaturesSection({ items = FEATURES }: { items?: Feature[] }) 
                                 initial="hidden"
                                 whileInView="show"
                                 viewport={{ once: true, amount: 0.6, margin: '-80px 0px -80px 0px' }}
-                                className="mb-4 flex items-center -space-x-3 lg:-space-x-3.5"
+                                className="mb-4 flex items-center -space-x-3"
                             >
                                 {PLATFORM_ICONS.map((ic) => (
                                     <motion.span
                                         key={ic.alt}
                                         variants={chipVariants}
-                                        className="relative overflow-hidden rounded-full border-white border-4 lg:border-[#FFF7F3]"
+                                        className="relative overflow-hidden rounded-full border-white border z-0 lg:border-[#FFF7F3]"
                                         aria-label={ic.alt}
                                         title={ic.alt}
                                     >
-                                        <Image src={ic.src} alt={ic.alt} width={28} height={28} className="lg:w-[40px] z-0 bg-[#FFF7F3] lg:h-[40px]" priority />
+                                        <Image src={ic.src} alt={ic.alt} width={28} height={28} className="lg:w-[40px] z-30 bg-[#FFF7F3] lg:h-[40px]" priority />
                                     </motion.span>
                                 ))}
                             </motion.div>

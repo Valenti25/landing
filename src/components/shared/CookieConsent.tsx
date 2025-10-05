@@ -61,11 +61,11 @@ export function CookieConsent() {
             {/* Description */}
             <p className="mt-2 text-sm lg:text-lg leading-6 text-[#303542B2]">
                 เพื่อเพิ่มประสิทธิภาพและประสบการณ์ที่ดีในการใช้งานเว็บไซต์ของท่าน
-                ท่านสามารถอ่าน รายละเอียดเพิ่มเติมได้ที่ นโยบายความเป็นส่วนตัว{" "}
+                ท่านสามารถอ่าน รายละเอียดเพิ่มเติมได้ที่ นโยบายความเป็นส่วนตัว
                 <a href="/legal?section=privacy" className="underline font-medium">
                     นโยบายความเป็นส่วนตัว
-                </a>{" "}
-                และ{" "}
+                </a>
+                และ
                 <a href="/legal" className="underline font-medium">
                     นโยบายคุกกี้
                 </a>

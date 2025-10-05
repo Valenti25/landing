@@ -70,7 +70,7 @@ export default function TabContent({ activeTab, onSwitchTab }: TabContentProps) 
     switch (v) {
       case "consent":
         return (
-          <div className="prose prose-lg max-w-none text-[#736862]">
+          <div className="prose prose-lg pt-7 max-w-none text-[#736862]">
             <h2>การยอมรับเงื่อนไข</h2>
             <p>เมื่อคุณเข้าถึงหรือใช้บริการ ถือว่าคุณยอมรับเงื่อนไขนี้และนโยบายที่อ้างอิงถึงทั้งหมด หากไม่เห็นด้วย โปรดงดใช้บริการ</p>
 
